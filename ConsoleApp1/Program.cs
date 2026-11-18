@@ -16,7 +16,6 @@ class Program
         Random rng = new Random(4000);
         int choice = 0;
 
-        // Main program loop to display the menu and process user selections
         while (choice != 5)
         {
             Console.WriteLine();
@@ -28,7 +27,6 @@ class Program
             Console.WriteLine("5. Quit");
             Console.Write("Choose 1 through 5: ");
 
-            // Input validation loop to ensure choice is between 1 and 5
             while (!int.TryParse(Console.ReadLine(), out choice) || choice < 1 || choice > 5)
             {
                 Console.WriteLine("Choose a number from 1 to 5.");
@@ -44,7 +42,6 @@ class Program
                 
                 int score = -1;
 
-                // Validation loop to ensure score is between 0 and 100
                 while (true)
                 {
                     Console.Write("Score: ");
@@ -86,7 +83,6 @@ class Program
                 int wins = 0;
                 string again = "y";
 
-                // Loop to handle dice rolling as long as the user wants to continue
                 while (again == "y" || again == "Y")
                 {
                     rolls++;
@@ -132,7 +128,6 @@ class Program
 
                 int[] scores = new int[5];
 
-                // For loop to read 5 individual scores from the user
                 for (int i = 0; i < scores.Length; i++)
                 {
                     Console.Write($"Score {i + 1}: ");
@@ -143,7 +138,6 @@ class Program
                 int high = scores[0];
                 int passing = 0;
 
-                // Foreach loop to iterate through scores, calculate total, highest score, and passing count
                 foreach (int s in scores)
                 {
                     total += s;
